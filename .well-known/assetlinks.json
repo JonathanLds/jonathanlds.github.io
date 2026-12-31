@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jonathanlds.twa",
+      "sha256_cert_fingerprints": [
+        "06:F6:3C:ED:9C:D2:9B:32:24:17:BC:8B:94:96:F9:02:36:9B:1E:F7:1D:34:F9:93:8B:30:A7:A3:C6:C9:D5:7A"
+      ]
+    }
+  }
+]
